@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<!-- connect-src 'none': the page cannot send a file or a result anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'self'; font-src data: blob:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>PDF Address Tool</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main id="main">
+<form id="gate">
+<h1>กรุณาใส่รหัสผ่าน</h1>
+<label for="password">รหัสผ่าน</label>
+<input id="password" type="password" autocomplete="current-password" required autofocus>
+<button>เข้าใช้งาน</button>
+<p id="gate-message" role="alert"></p>
+</form>
+</main>
+<script type="module" src="gate.js"></script>
+</body>
+</html>
